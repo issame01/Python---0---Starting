@@ -1,5 +1,6 @@
 from typing import Any
 
+
 def all_thing_is_obj(object: Any) -> int:
     obj_type = type(object).__name__
 
@@ -10,5 +11,3 @@ def all_thing_is_obj(object: Any) -> int:
         obj_type = object + " is in the kitchen"
     print(f"{obj_type.capitalize()} : {type(object)}")
     return 42
-
-
